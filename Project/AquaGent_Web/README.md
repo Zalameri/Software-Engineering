@@ -16,7 +16,7 @@ Real screenshots of the running app, taken by `tests/browser_check.py` (see `evi
 
 ## Quick start — Mac / Linux
 
-Clone this repository, open a terminal in its folder, and run:
+Clone this repository, open a terminal in the `Project/AquaGent_Web` folder, and run:
 
 ```bash
 python3 -m venv .venv
